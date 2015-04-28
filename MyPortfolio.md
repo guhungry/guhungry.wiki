@@ -13,5 +13,11 @@ There are 3 steps as following:
  * Click 'Refresh Data' button
 
 2. Migrate Transactions Data
-
+ * Go to Transaction Sheet
+ * Copy Data from cell 'B11' to last row at column 'K'
+![Copy data from original template](https://raw.githubusercontent.com/guhungry/guhungry/master/WikiResource/MyPortfolio/MyPortfilio-Migration-2-2-Copy.png)
+ * Open new Portfolio Template file and then go to 'Transaction' Sheet
+ * Paste Data to cell 'B11' in Transaction Sheet
+![Paste data to new template](https://raw.githubusercontent.com/guhungry/guhungry/master/WikiResource/MyPortfolio/MyPortfilio-Migration-2-3-Paste.png)
+ * Click 'เรียงตามหลักทรัพย์' button
 3. Update Stock Portfolio Report
