@@ -21,3 +21,7 @@ There are 3 steps as following:
 ![Paste data to new template](https://raw.githubusercontent.com/guhungry/guhungry/master/WikiResource/MyPortfolio/MyPortfilio-Migration-2-3-Paste.png)
  * Click 'เรียงตามหลักทรัพย์' button
 3. Update Stock Portfolio Report
+ * In new Template file go to 'DataFromWeb' Sheet
+ * Click 'Update Data' button
+![Update portfolio report](https://raw.githubusercontent.com/guhungry/guhungry/master/WikiResource/MyPortfolio/MyPortfilio-Migration-3-1-Update.png)
+ * Congratulations! Migration finish data and report should be ready.
